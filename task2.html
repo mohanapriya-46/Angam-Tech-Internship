@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task2</title>
+</head>
+<body>
+    <h1><b>Ultra Advanced Multi-Section Registration Form</b></h1>
+    <form><br><br>
+        <fieldset>
+            <legend>
+                🧍‍♀️Personal Details
+            </legend>
+            <label for="name">Full Name:</label>
+            <input type="text" placeholder="Your Full Name">(Only alphabets allowed)<br><br>
+            <label for="number">Mobile Number:</label>
+            <input type="tel" maxlength="10" pattern=[6-9][0-9]{9} placeholder="Indian Mobile Number">(Starts with 6-9,total 10 digits)<br><br>
+            <label for="email">Email ID:</label>
+            <input type="email" placeholder="example@domain.com">(Email must contain @ and .)<br><br>
+            <label for="dob">Date of Birth</label>
+            <input type="date">
+        </fieldset>
+        <fieldset>
+            <legend>🏠Address Section(Nested)</legend>
+            <fieldset>
+                <legend>
+                    Permanent Address
+                </legend>
+                <textarea for="message"  rows="2" cols="30">Your Permanent Address</textarea><br><br>
+                <label for="number">Pincode</label>
+                <input type="number" min="6" max="10" placeholder="6-digit PIN"><br><br>
+            </fieldset>
+            <fieldset>
+                <legend>Temporary Address</legend>
+                <textarea for="message" rows="2" cols="30">Your Temporary Address</textarea><br><br>
+                <label for="number">Pincode</label>
+                <input type="number" min="6" max="10" placeholder="6-digit PIN"><br><br>
+            </fieldset>
+        </fieldset>
+        <fieldset>
+            <legend>
+                🎓Education Details
+            </legend>
+            <label>Select Degree</label>
+            <select name="Choose Degree">
+                <option value=" ">--Choose Degree--</option>
+                <option value="mca">MCA</option>
+                <option value="b.sc">B.Sc</option>
+                <option value="bba">BBA</option>
+                <option value="bca">BCA</option>
+            </select><br><br>
+            <label for="text">College Roll Number</label>
+            <input type="text" placeholder="Format:AB1234" min="2" max="4">(2 letters + 4 digits)<br><br>
+        </fieldset>
+        <fieldset>
+            <legend>🔏Account Information</legend>
+            <label for="text">Username:</label>
+            <input type="text" placeholder="Use only letters & numbers" min="5" max="15" maxlength="15">(5-15 characters)<br><br>
+             <label for="password">Create Password:</label>
+            <input type="password" placeholder="Min 6 chars,1 uppercase"><br><br>
+            <label for="password">Confirm Password:</label>
+            <input type="password"><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>💡Skill Set</legend>
+            <label for="text">Select Your Skills:</label><br>
+            <input type="checkbox" name="text" value="HTML">HTML<br>
+            <input type="checkbox" name="text" value="CSS">CSS<br>
+             <input type="checkbox" name="text" value="JS">JS<br>
+              <input type="checkbox" name="text" value="Python">Python<br>
+               <input type="checkbox" name="text" value="Java">Java<br><br>
+        </fieldset>
+        <fieldset>
+            <legend>📄Document Upload</legend>
+            <label for="text">Upload ID Proof(JPG/PNG/PDF):</label>
+            <input type="file" accept=".jpg,.png,.pdf"><br><br>
+            <label for="text">Upload Profile Picture</label>
+            <input type="file"><br><br>
+            </fieldset>
+            <fieldset>
+                <legend>🎨</legend>
+                <label for="color">Choose Profile Theme Color:</label>
+                <input type="color"><br><br>
+          <input type="review" value="Profile Review">
+          <input type="reset" value="Clear All">
+          <input type="Submit" value="Submit Registration">
+            </fieldset>
+            
+    </form>
+</body>
+</html>
